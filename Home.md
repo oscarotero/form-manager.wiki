@@ -1,1 +1,1 @@
-[Examples]
+View some [[Examples]]
